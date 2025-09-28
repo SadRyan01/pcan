@@ -1,0 +1,19 @@
+/* src/components/Header/header.module.css */
+.header {
+  background-color: #001f3f;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.nav span {
+  font-size: 1rem;
+}
